@@ -1,0 +1,247 @@
+.manage {
+  padding: 16px 20px;
+}
+
+.manage-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.manage-header h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.manage-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.manage-actions button {
+  padding: 4px 12px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.manage-import {
+  margin-bottom: 12px;
+}
+
+.manage-import textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 12px;
+  font-family: monospace;
+  resize: vertical;
+  box-sizing: border-box;
+  background: transparent;
+  color: inherit;
+}
+
+.manage-import button {
+  margin-top: 6px;
+  padding: 4px 16px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.import-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: #666;
+}
+
+.btn-sample {
+  padding: 3px 10px !important;
+  font-size: 11px !important;
+  background: #6c757d !important;
+}
+
+.btn-delete-all {
+  background: #e74c3c !important;
+}
+
+.manage-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.manage-search {
+  margin-bottom: 12px;
+}
+
+.manage-search input {
+  width: 100%;
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 13px;
+  background: transparent;
+  color: inherit;
+  box-sizing: border-box;
+}
+
+.manage-search input:focus {
+  outline: none;
+  border-color: var(--blue, rgb(88, 164, 246));
+}
+
+.manage-form input {
+  flex: 1;
+  min-width: 120px;
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 13px;
+  background: transparent;
+  color: inherit;
+  box-sizing: border-box;
+}
+
+.manage-form input:focus {
+  outline: none;
+  border-color: var(--blue, rgb(88, 164, 246));
+}
+
+.manage-form button {
+  padding: 6px 16px;
+  font-size: 13px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.manage-cancel {
+  background: #999 !important;
+}
+
+.manage-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.manage-empty {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+  font-size: 13px;
+}
+
+.manage-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  border: 1px solid rgba(128, 128, 128, 0.2);
+  border-radius: 6px;
+  gap: 12px;
+}
+
+.manage-item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.manage-item-name {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.manage-item-url {
+  font-size: 11px;
+  color: #888;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.manage-item-tags {
+  margin-top: 4px;
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.manage-tag {
+  font-size: 11px;
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: rgba(88, 164, 246, 0.15);
+  color: var(--blue, rgb(88, 164, 246));
+}
+
+.query-tag {
+  background: rgba(255, 152, 0, 0.15);
+  color: #ff9800;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+.manage-item-btns {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.manage-item-btns button {
+  padding: 3px 10px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.manage-item-edit {
+  background: var(--blue, rgb(88, 164, 246)) !important;
+}
+
+.manage-item-del {
+  background: #e74c3c !important;
+}
+
+.manage-error {
+  padding: 20px;
+  color: #e74c3c;
+  font-size: 14px;
+}
+
+.manage-dev-hint {
+  padding: 8px 12px;
+  background: #fff3cd;
+  color: #856404;
+  font-size: 12px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.manage-toast {
+  position: fixed;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  z-index: 9999;
+  animation: toast-fade 2s ease-out forwards;
+}
+
+@keyframes toast-fade {
+  0% { opacity: 0; transform: translateX(-50%) translateY(10px); }
+  15% { opacity: 1; transform: translateX(-50%) translateY(0); }
+  85% { opacity: 1; transform: translateX(-50%) translateY(0); }
+  100% { opacity: 0; transform: translateX(-50%) translateY(-10px); }
+}

@@ -1,0 +1,42 @@
+{
+  "main": "index.html",
+  "preload": "preload/services.js",
+  "logo": "logo.png",
+  "development": {
+    "main": "http://localhost:5173"
+  },
+  "features": [
+    {
+      "code": "jump",
+      "explain": "输入关键词快速跳转到对应地址",
+      "mainPush": true,
+      "cmds": [
+        "链接跳转",
+        "跳转",
+        "快开",
+        "jump",
+        {
+          "type": "regex",
+          "label": "链接跳转",
+          "match": "/^[\\/、].+$/",
+          "minLength": 2
+        }
+      ]
+    },
+    {
+      "code": "manage",
+      "explain": "管理名称-地址映射配置",
+      "cmds": [
+        "快开",
+        "配置跳转",
+        "管理链接跳转",
+        {
+          "type": "regex",
+          "label": "添加链接",
+          "match": "/^https?:\\/\\/[^\\s/$.?#][^\\s]*$/i",
+          "minLength": 8
+        }
+      ]
+    }
+  ]
+}
